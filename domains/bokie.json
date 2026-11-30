@@ -1,21 +1,17 @@
 {
+  "repo": "https://github.com/kaynekaido99-dotcom/Project1-11-41github.io",
 
   "owner": {
-    "username": "is-a-good-dev",
+    "username": "kaynekaido99-dotcom",
     "email": "kaynekaido33@gmail.com"
   },
 
   "target": {
     "CNAME": {
-       "name": "docs", 
-       "value": ""
-     },
-    "<OPTIONAL TXT ( REPLACE THIS  WITH TXT ) >": {
-       "name": "TEXT value, if using vercel only use _vercel, not _vercel.domainname", 
-       "value": "Project1-11-41github.io"
-     }
+      "name": "project", 
+      "value": "Project1-11-41github.io"
+    }
   },
 
   "proxied": false
 }
-
