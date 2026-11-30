@@ -1,1 +1,21 @@
+{
+
+  "owner": {
+    "username": "is-a-good-dev",
+    "email": "kaynekaido33@gmail.com"
+  },
+
+  "target": {
+    "CNAME": {
+       "name": "docs", 
+       "value": ""
+     },
+    "<OPTIONAL TXT ( REPLACE THIS  WITH TXT ) >": {
+       "name": "TEXT value, if using vercel only use _vercel, not _vercel.domainname", 
+       "value": "Project1-11-41github.io"
+     }
+  },
+
+  "proxied": false
+}
 
